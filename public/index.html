@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Online</title>
+    <link rel="stylesheet" href="/css/base.css">
+    <link rel="stylesheet" href="/css/index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <div class="page-container">
+        <div class="main-title">
+            <header>
+                <h1>Jeopardy</h1>
+            </header>
+        </div>
+
+            <div class="text-bar">
+                <label class="theme-switch theme-switch--corner">
+                    <input id="themeToggle" type="checkbox">
+                    <span class="theme-switch__ui" aria-hidden="true"></span>
+                    <span class="theme-switch__label">Theme</span>
+                </label>
+
+                <p>Quiz a tema anime</p>
+                <p>Seleziona il numero di giocatori, da 2 a 4</p>
+
+                <div class="players-select">
+                    <label for="players"></label>
+                    <form id="start-form" action="/start" method="POST" class="start-wrapper">
+                        <select id="players" name="players" required>
+                            <option value="" selected disabled>Scegli...</option>
+                            <option value="2">2 giocatori</option>
+                            <option value="3">3 giocatori</option>
+                            <option value="4">4 giocatori</option>
+                        </select>
+
+                        <button id="start-btn" class="btn-primary" type="submit" disabled>Start</button>
+                    </form>
+                </div>
+
+
+
+                <script src="/js/theme.js" defer></script>
+            </div>
+
+    </div>
+</body>
+
+
+</html>
+
+

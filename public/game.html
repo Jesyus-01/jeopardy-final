@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>game</title>
+    <link rel="stylesheet" href="/css/base.css">
+    <link rel="stylesheet" href="/css/game.css">
+</head>
+<body class="page-game">
+<div class="game-stage">
+    <div id="gameRoot" class="game-root"></div>
+</div>
+
+<!-- ===== Dialog domanda ===== -->
+<dialog id="questionDlg" class="q-dlg">
+
+    <!-- testata -->
+    <div class="q-dlg__head">
+        <span id="qTitle" class="q-dlg__title"></span>
+        <button id="qCloseX" type="button" class="q-dlg__x" aria-label="Chiudi">✕</button>
+    </div>
+
+    <!-- corpo scrollabile -->
+    <div class="q-dlg__content">
+        <p id="qText" class="q-dlg__text"></p>
+        <div id="qMedia" class="q-dlg__media"></div>
+
+        <!-- opzioni MCQ (popolate da JS) -->
+        <div id="qOptions" class="q-dlg__options" hidden></div>
+
+        <!-- input risposta OPEN -->
+        <input
+                id="qAnswerInput"
+                type="text"
+                class="q-answer-input"
+                placeholder="Scrivi la tua risposta…"
+                autocomplete="off"
+                hidden
+        >
+
+        <!-- feedback esito -->
+        <div id="qFeedback" class="q-feedback" hidden></div>
+    </div>
+
+    <!-- azioni -->
+    <div class="q-dlg__actions">
+        <button id="qSubmitBtn" type="button" class="q-btn q-btn--primary" hidden>
+            Invia risposta
+        </button>
+        <button id="qClose" type="button" class="q-btn q-btn--ghost">
+            Chiudi
+        </button>
+    </div>
+
+</dialog>
+
+<script src="/js/theme-apply.js"></script>
+<script src="/js/game.js" type="module"></script>
+</body>
+</html>

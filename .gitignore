@@ -1,0 +1,27 @@
+# Dipendenze
+node_modules/
+
+# Variabili d'ambiente (mai committare credenziali!)
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Log
+logs/
+*.log
+npm-debug.log*
+
+# Runtime
+pids/
+*.pid
+*.seed

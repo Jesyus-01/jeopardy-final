@@ -1,0 +1,91 @@
+#board {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+#players-board {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 4rem 2rem;
+}
+
+.player-card {
+    flex: 1 1 260px;
+    max-width: 320px;
+    aspect-ratio: 3 / 4;
+    padding: 2rem 1.5rem;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+    border-radius: 24px;
+    border: 2px solid var(--border-muted);
+    background-color: var(--bg);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    box-sizing: border-box;
+}
+
+.avatar-container {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 0.75rem;
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--primary);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.avatar-nav {
+    background: transparent;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    padding: 0.25rem;
+    font-size: 1.6rem;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.2s ease, transform 0.15s ease;
+}
+.avatar-nav:hover { color: var(--primary); transform: translateY(-1px); }
+.avatar-nav:active { transform: translateY(0); }
+
+.player-name {
+    width: 100%;
+    padding: 0.5rem 0;
+    border: none;
+    border-bottom: 1px solid var(--border);
+    border-radius: 0;
+    background: transparent;
+    color: var(--text);
+    text-align: left;
+    font-size: 1rem;
+    outline: none;
+    margin-top: auto;
+}
+.player-name:focus { border-bottom-color: var(--primary); }
+.player-name::placeholder { color: var(--text-muted); }
+
+.board-start{
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
